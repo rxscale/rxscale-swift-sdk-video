@@ -1,0 +1,16 @@
+/* The video call's pre-join screen. */
+
+"default_title" = "Video consultation";
+"ready_message" = "The call uses your camera and microphone.";
+"join" = "Join call";
+"in_call" = "Call in progress";
+"camera_denied" = "Camera access is off";
+"microphone_denied" = "Microphone access is off";
+"camera_and_microphone_denied" = "Camera and microphone access are off";
+"denied_message" = "Turn on access in Settings, then try again.";
+"open_settings" = "Open settings";
+"try_again" = "Try again";
+"expired" = "This call link has expired";
+"expired_message" = "Open the appointment again to join the call.";
+"offline" = "You are offline";
+"offline_message" = "Connect to the internet, then try again.";

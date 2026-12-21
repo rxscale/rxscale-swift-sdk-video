@@ -1,0 +1,16 @@
+/* The video call's pre-join screen. */
+
+"default_title" = "Videosprechstunde";
+"ready_message" = "Für den Anruf werden Ihre Kamera und Ihr Mikrofon verwendet.";
+"join" = "Anruf beitreten";
+"in_call" = "Anruf läuft";
+"camera_denied" = "Kein Zugriff auf die Kamera";
+"microphone_denied" = "Kein Zugriff auf das Mikrofon";
+"camera_and_microphone_denied" = "Kein Zugriff auf Kamera und Mikrofon";
+"denied_message" = "Erlauben Sie den Zugriff in den Einstellungen und versuchen Sie es dann erneut.";
+"open_settings" = "Einstellungen öffnen";
+"try_again" = "Erneut versuchen";
+"expired" = "Der Link zu diesem Anruf ist abgelaufen";
+"expired_message" = "Öffnen Sie den Termin erneut, um am Anruf teilzunehmen.";
+"offline" = "Keine Internetverbindung";
+"offline_message" = "Verbinden Sie sich mit dem Internet und versuchen Sie es dann erneut.";

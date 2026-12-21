@@ -1,0 +1,6 @@
+RxScale Patient Video SDK for iOS
+Copyright 2026 RxScale
+
+This product depends on the Jitsi Meet SDK, licensed under the Apache License 2.0. Swift Package
+Manager downloads it from Jitsi's repository
+(https://github.com/jitsi/jitsi-meet-ios-sdk-releases); it is not part of this repository.

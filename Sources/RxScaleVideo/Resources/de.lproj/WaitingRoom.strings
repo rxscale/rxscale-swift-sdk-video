@@ -1,0 +1,36 @@
+/* The waiting-room screen (RxWaitingRoomView). The same texts as the Android screen's. */
+
+"title" = "Wartezimmer";
+"checking" = "Ihr Platz in der Warteschlange wird geprüft …";
+"position_label" = "Ihr Platz in der Warteschlange";
+"estimated_wait" = "Geschätzte Wartezeit: %ld Min.";
+"next" = "Sie sind als Nächstes an der Reihe.";
+"doctors_online" = "Ärztinnen und Ärzte online: %ld";
+"no_doctors_online" = "Im Moment ist keine Ärztin und kein Arzt online.";
+"visit_reason" = "Grund Ihres Besuchs: %@";
+"keep_open" = "Lassen Sie diese App geöffnet, während Sie warten. Der Videoanruf beginnt hier.";
+"leave_warning" = "Sie haben die App verlassen. Nach etwa zwei Minuten außerhalb der App sehen Ärztinnen und Ärzte Sie im Wartezimmer erst wieder, wenn Sie zurückkommen. Ihr Platz in der Warteschlange bleibt erhalten.";
+"reconnecting" = "Verbindungsproblem. Neuer Versuch …";
+"phone_on_file" = "Die Praxis erreicht Sie unter %@.";
+"phone_prompt" = "Geben Sie eine Telefonnummer an, damit die Praxis Sie erreicht, falls der Videoanruf nicht klappt.";
+"phone_label" = "Telefonnummer";
+"phone_save" = "Nummer speichern";
+"phone_invalid" = "Geben Sie eine Telefonnummer mit 5 bis 20 Zeichen ein.";
+"phone_failed" = "Die Nummer konnte nicht gespeichert werden. Versuchen Sie es erneut.";
+"leave" = "Warteschlange verlassen";
+"leave_failed" = "Sie konnten die Warteschlange nicht verlassen. Versuchen Sie es erneut.";
+"connecting" = "Eine Ärztin oder ein Arzt ist bereit";
+"connecting_message" = "Der Videoanruf wird geladen …";
+"connect_failed" = "Der Videoanruf konnte nicht geladen werden";
+"connect_failed_message" = "Prüfen Sie Ihre Verbindung und versuchen Sie es dann erneut. Die Ärztin oder der Arzt wartet auf Sie.";
+"connect_failed_other_message" = "Versuchen Sie es gleich noch einmal. Die Ärztin oder der Arzt wartet auf Sie.";
+"call_expired" = "Der Link zum Videoanruf ist abgelaufen";
+"call_expired_message" = "Prüfen Sie Datum und Uhrzeit Ihres Geräts und versuchen Sie es dann erneut.";
+"try_again" = "Erneut versuchen";
+"timed_out" = "Sie haben Ihren Platz in der Warteschlange verloren";
+"timed_out_message" = "Sie waren zu lange nicht in der App.";
+"cancelled" = "Ihr Platz in der Warteschlange wurde storniert";
+"left" = "Sie haben die Warteschlange verlassen";
+"ended_message" = "Sie sind nicht mehr in der Warteschlange.";
+"unavailable" = "Dieser Platz in der Warteschlange ist nicht verfügbar";
+"rejoin" = "Erneut anstellen";
